@@ -2,7 +2,7 @@
 
 # Dragon Quest IX Extended — v1.0
 
-![Dragon Quest IX Extended](IMAGES/banniere.jpg)
+![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
 
 **Dragon Quest IX Extended** est un mod gratuit de *Dragon Quest IX : Les Sentinelles du Firmament* (Nintendo DS).
 Il ajoute du contenu pour l'après-jeu : une nouvelle vocation, de nouveaux équipements, six boss Legacy, des quêtes

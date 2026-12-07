@@ -2,7 +2,7 @@
 
 # Dragon Quest IX Extended — v1.0
 
-![Dragon Quest IX Extended](IMAGES/banniere.jpg)
+![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
 
 **Dragon Quest IX Extended** は、ニンテンドーDS『ドラゴンクエストIX 星空の守り人』の無料改造（MOD）です。
 クリア後のやりこみ要素を追加します：新しい職業、新しい装備、6体の伝説ボス、新しいクエスト、そして秘密の冒険。

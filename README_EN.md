@@ -2,7 +2,7 @@
 
 # Dragon Quest IX Extended — v1.0
 
-![Dragon Quest IX Extended](IMAGES/banniere.jpg)
+![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
 
 **Dragon Quest IX Extended** is a free mod of *Dragon Quest IX: Sentinels of the Starry Skies* (Nintendo DS).
 It adds post-game content: a new vocation, new equipment, six Legacy bosses, new quests and a secret adventure.
