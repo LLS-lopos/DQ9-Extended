@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dragon Quest IX Extended — Patcher en ligne</title>
+<meta name="description" content="Installateur gratuit de Dragon Quest IX Extended, directement dans le navigateur. Aucun fichier n'est envoyé sur Internet.">
+<link rel="icon" href="IMAGES/icone.png">
+<link rel="stylesheet" href="patcher/style.css">
+</head>
+<body>
+<header>
+	<div class="contenu entete">
+		<div>
+			<h1>Dragon Quest IX Extended</h1>
+			<p class="sous-titre" data-t="sous_titre"></p>
+		</div>
+		<nav class="langues" aria-label="Langue">
+			<button data-langue="fr">Français</button>
+			<button data-langue="en">English</button>
+			<button data-langue="ja">日本語</button>
+		</nav>
+	</div>
+</header>
+
+<main class="contenu">
+	<section class="etape">
+		<h2 data-t="etape1"></h2>
+		<label class="fichier"><input type="file" id="rom" accept=".nds,application/octet-stream"><span data-t="parcourir"></span><em id="nom-rom"></em></label>
+		<p id="etat-rom" class="etat"></p>
+	</section>
+
+	<section class="etape">
+		<h2 data-t="etape2"></h2>
+		<p id="patch-auto"></p>
+		<label class="case"><input type="checkbox" id="manuel"> <span data-t="patch_manuel"></span></label>
+		<label class="fichier" id="bloc-patch" hidden><input type="file" id="patch" accept=".xdelta,.vcdiff"><span data-t="parcourir"></span><em id="nom-patch"></em></label>
+	</section>
+
+	<section class="etape">
+		<h2 data-t="etape3"></h2>
+		<input type="text" id="nom" autocomplete="off" spellcheck="false" placeholder="Damso">
+		<p class="aide" data-t="aide3"></p>
+	</section>
+
+	<p id="fichier-cree" class="fichier-cree"></p>
+	<button id="convertir" class="convertir" data-t="convertir"></button>
+	<div class="barre"><div id="barre"></div></div>
+	<p id="etat" class="etat" role="status"></p>
+	<p><a id="telecharger" class="telecharger" hidden></a></p>
+
+	<p class="note" data-t="note_memoire"></p>
+</main>
+
+<footer>
+	<div class="contenu">
+		<p data-t="pied"></p>
+		<p><a href="https://github.com/damien080505/DQ9-Extended" data-t="lien_projet"></a> · <a href="patcher/lib/LISEZ-MOI.txt">Rom Patcher JS (MIT)</a></p>
+	</div>
+</footer>
+<script src="patcher/app.js"></script>
+</body>
+</html>

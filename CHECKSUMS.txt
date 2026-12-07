@@ -1,0 +1,37 @@
+DQ9 Extended v1.0 — empreintes / checksums / チェックサム
+
+SHA-256
+
+[USA]
+ROM originale / original ROM / 元のROM : Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es).nds
+  SHA-256 a5bbe96f69256d973c145d92e69bb8813b6f07edf28abfd9d69b9c2c75599b32
+  SHA-1   c7c3014c237900c8281289b8bc76a781969b6278
+Patch : PATCHS/DQ9_Extended_v1.0_USA.xdelta  (19664282 octets / bytes)
+  SHA-256 06a3205d491bb27af1d88420ba73d7f0aae72773c32e195ecc7152e9b3457999
+ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0_USA.nds  (268435456 octets / bytes)
+  SHA-256 ca3d9316a210c73106b307936206410ea288a9634c417365bb567009334baabe
+  SHA-1   afb58deaa3391f568748190ddd335dd6e0a6e373
+
+[EUR]
+ROM originale / original ROM / 元のROM : Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It).nds
+  SHA-256 f305494b1059b2bea0b253777f660018b4cc5e74c43ac422732de6bbe7a63b1f
+  SHA-1   ff761d349709f329c8ac4bd0023fdce21861e8a1
+Patch : PATCHS/DQ9_Extended_v1.0_EUR.xdelta  (17746430 octets / bytes)
+  SHA-256 818654fbe2c936c6983a42445e63f363c71c96ed602617ab9a9a15d0c7d10ae3
+ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0_EUR.nds  (268435456 octets / bytes)
+  SHA-256 17a4f7adbc4b9f751067d4dcdd3098c1c3a5dc26559be2015e515f3e7f16c706
+  SHA-1   04ca7df5799f3726db55332a106db7bbcb1f5d18
+
+[JAP]
+ROM originale / original ROM / 元のROM : Dragon Quest IX - Hoshizora no Mamoribito (Japan).nds
+  SHA-256 b7a7f82f9da6f5bd08b5ae436d67cbde020f15e79534e0d34853201cd24d775d
+  SHA-1   4b219246c06343ad56cedfb183ea3bd737776eda
+Patch : PATCHS/DQ9_Extended_v1.0_JAP.xdelta  (15406449 octets / bytes)
+  SHA-256 0c95a08ec98a15bb4b96acbfa61962197c6a610746bbc120bae9cadca6110515
+ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0_JAP.nds  (268435456 octets / bytes)
+  SHA-256 f151bf632f2a611a34b986124cf5d3e7a6ccc3902b10587cfe9518d1aa48d8ee
+  SHA-1   3e1eced54cfbafad37ea5426a7c3b32314381942
+
+[Installateur Windows / Windows installer / Windows版インストーラー]
+INSTALLATEUR/DQ9 Extended Patcher.exe  (53351936 octets / bytes)
+  SHA-256 38717cc6ed995b4af6458daee8c00b226d8af9e90fc6576a2f6e2cf3785ae57d

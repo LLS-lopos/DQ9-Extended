@@ -1,0 +1,35 @@
+**Français** · [English](#english) · [日本語](#日本語)
+
+# Problèmes connus — v1.0
+
+- Certaines animations des nouvelles aptitudes du Héros seront améliorées dans une future version.
+- Les monstres du palais réapparaissent après avoir quitté la zone et y être revenu, après le départ de Damso et Coco.
+- Des erreurs de traduction peuvent encore subsister malgré les vérifications.
+- **DSi et 3DS :** TWiLight Menu++ doit être réglé en mode DSi forcé ([comment faire](README.md#régler-twilight-menu-dsi-3ds)). En mode DS ou en mode DSi normal, le menu peut se bloquer ou un écran « Heap Allocation Error » peut apparaître.
+- **DS et DS Lite :** pas encore compatibles (mémoire insuffisante).
+
+Tu as trouvé autre chose ? [Signale-le ici](https://github.com/damien080505/DQ9-Extended/issues/new/choose).
+
+---
+
+## English
+
+- Some animations of the Hero's new abilities will be improved in a future version.
+- The palace monsters come back after you leave the area and return, once Damso and Coco have left.
+- Translation errors may still remain despite the checks.
+- **DSi and 3DS:** TWiLight Menu++ must be set to forced DSi mode ([how to](README_EN.md#setting-up-twilight-menu-dsi-3ds)). In DS mode or normal DSi mode, the menu can freeze or a "Heap Allocation Error" screen can appear.
+- **DS and DS Lite:** not compatible yet (not enough memory).
+
+Found something else? [Report it here](https://github.com/damien080505/DQ9-Extended/issues/new/choose).
+
+---
+
+## 日本語
+
+- ゆうしゃの新しい特技のアニメーションの一部は、今後のバージョンで改善します。
+- ダムソとココが去ったあと、エリアを出て戻ると、宮殿のモンスターが再び現れます。
+- 確認はしていますが、翻訳ミスが残っている可能性があります。
+- **DSi・3DS：** TWiLight Menu++ は DSiモード（強制）に設定してください（[設定方法](README_JP.md#twilight-menu-の設定dsi3ds)）。DSモードや通常のDSiモードでは、メニューが止まったり「Heap Allocation Error」の画面が出たりすることがあります。
+- **DS・DS Lite：** まだ対応していません（メモリー不足）。
+
+ほかに見つけたら [こちらから報告](https://github.com/damien080505/DQ9-Extended/issues/new/choose) してください。

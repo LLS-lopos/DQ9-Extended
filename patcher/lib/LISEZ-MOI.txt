@@ -1,0 +1,4 @@
+Moteur de patch : Rom Patcher JS, par Marc Robledo (https://github.com/marcrobledo/RomPatcher.js), licence MIT
+(texte complet : LICENSE_RomPatcherJS.txt). Fichiers repris sans modification :
+- BinFile.js
+- RomPatcher.format.vcdiff.js

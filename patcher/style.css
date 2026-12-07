@@ -1,0 +1,65 @@
+/* Couleurs du projet (les mêmes que l'installateur Windows) */
+:root {
+	--nuit: #101c30;
+	--or: #e6be78;
+	--parchemin: #eee5c7;
+	--encre: #473533;
+	--ciel: #3b81bf;
+	--ciel-clair: #89c9f0;
+	--vert: #2e7d32;
+	--rouge: #b71c1c;
+}
+* { box-sizing: border-box; }
+body {
+	margin: 0; background: var(--parchemin); color: var(--encre);
+	font: 16px/1.5 "Segoe UI", system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+}
+.contenu { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+header { background: var(--nuit); color: var(--or); }
+.entete { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: space-between; padding: 18px; }
+h1 { font: bold 1.9rem Georgia, "Times New Roman", serif; margin: 0; }
+.sous-titre { color: var(--ciel-clair); margin: 4px 0 0; }
+.langues button {
+	background: var(--nuit); color: var(--or); border: 1px solid var(--or);
+	padding: 6px 12px; font: inherit; cursor: pointer; border-radius: 3px;
+}
+.langues button.actif { background: var(--or); color: var(--nuit); }
+main { padding-top: 10px; padding-bottom: 20px; }
+h2 { font: bold 1.15rem Georgia, "Times New Roman", serif; margin: 18px 0 8px; }
+.fichier { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.fichier input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.fichier span {
+	background: var(--nuit); color: var(--or); padding: 8px 18px; border-radius: 3px; cursor: pointer;
+}
+.fichier input:focus-visible + span { outline: 3px solid var(--ciel); }
+.fichier em { font-style: normal; word-break: break-all; }
+.case { display: block; margin: 6px 0 8px; cursor: pointer; }
+input[type=text] {
+	width: 100%; max-width: 340px; padding: 8px 10px; font: inherit;
+	border: 1px solid #b9a98a; border-radius: 3px; background: #fff; color: var(--encre);
+}
+.aide, .note { color: #78604f; font-size: 0.93rem; margin: 6px 0; }
+.note { margin-top: 24px; }
+.etat { min-height: 1.5em; margin: 6px 0; }
+.etat.ok { color: var(--vert); font-weight: 600; }
+.etat.erreur { color: var(--rouge); font-weight: 600; }
+.fichier-cree { font-weight: 700; margin: 22px 0 10px; word-break: break-all; }
+.convertir {
+	width: 100%; padding: 12px; border: 0; border-radius: 3px; cursor: pointer;
+	background: var(--ciel); color: #fff; font: bold 1.3rem "Segoe UI", system-ui, sans-serif;
+}
+.convertir:disabled { opacity: 0.55; cursor: wait; }
+.barre { height: 14px; background: #ddd2b2; border-radius: 3px; overflow: hidden; margin-top: 10px; }
+.barre div { height: 100%; width: 0; background: var(--ciel); transition: width 0.3s; }
+.barre div.attente { width: 100% !important; background: repeating-linear-gradient(45deg, var(--ciel) 0 14px, var(--ciel-clair) 14px 28px); background-size: 40px 40px; animation: defile 1s linear infinite; }
+@keyframes defile { from { background-position: 0 0; } to { background-position: 40px 0; } }
+.telecharger { display: inline-block; background: var(--vert); color: #fff; padding: 8px 18px; border-radius: 3px; text-decoration: none; }
+footer { background: var(--nuit); color: #c8d2e1; font-size: 0.9rem; padding: 10px 0; text-align: center; }
+footer a { color: var(--or); }
+[hidden] { display: none !important; }
+h1 { font-size: clamp(1.35rem, 6.2vw, 1.9rem); }
+p, em, .etat { overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+	.entete { padding: 14px 4px; }
+	.langues button { padding: 5px 9px; }
+}

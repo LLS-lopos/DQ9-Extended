@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 *.pyo
+# jamais de ROM ni de sauvegarde dans le dépôt
+*.nds
+*.sav
+*.dsv
+*.srm

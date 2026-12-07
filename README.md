@@ -1,70 +1,319 @@
-# DQ9 Extended
+**Français** | [English](README_EN.md) | [日本語](README_JP.md)
 
-Mod de *Dragon Quest IX : Sentinels of the Starry Skies* (Nintendo DS, version US), langue française.
+# Dragon Quest IX Extended — v1.0
 
-## Structure
+![Dragon Quest IX Extended](IMAGES/banniere.jpg)
 
-| Dossier | Contenu |
-|---|---|
-| `patches/01_deblocage_dlc/` | `dq9_dlc_unlock_v1.xdelta` : déblocage des quêtes DLC |
-| `patches/02_dq9_extended/` | `dq9_extended_v8.xdelta` : le mod complet (version v8) |
-| `configs/specifications/` | Fiches de contenu en texte : armes, équipements, objets, boss, butin, vocations |
-| `configs/production/` | Entrées JSON des scripts de construction (lots d'objets, boss legacy, vocations) |
+**Dragon Quest IX Extended** est un mod gratuit de *Dragon Quest IX : Les Sentinelles du Firmament* (Nintendo DS).
+Il ajoute du contenu pour l'après-jeu : une nouvelle vocation, de nouveaux équipements, six boss Legacy, des quêtes
+inédites et une aventure secrète. L'histoire d'origine ne change pas.
 
-## Appliquer un patch
+Il fonctionne avec les ROM **USA**, **Europe** et **Japon**, dans les **six langues** du jeu.
 
-ROM de départ : **Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es)**, non modifiée.
+> Projet communautaire gratuit et non officiel, indépendant de Square Enix, Level-5 et Nintendo.
+> Aucun fichier du jeu n'est fourni : tu dois utiliser ta propre copie du jeu (vidéo si besoin d'aide ou DM moi).
 
-| Fichier | SHA-1 |
-|---|---|
-| ROM US d'origine | `c7c3014c237900c8281289b8bc76a781969b6278` |
-| après `dq9_dlc_unlock_v1.xdelta` | `1be94bdc7da50b8509f154e0f836dc2d6b44bc5e` |
-| après `dq9_extended_v8.xdelta` | `ddbdd16c2747309ea36ab852c25bd286e20513f8` |
+## Sommaire
 
-Chaque patch s'applique **séparément** sur la ROM US d'origine (ils ne se cumulent pas).
+1. [Télécharger et installer](#1-télécharger-et-installer)
+2. [Quelle ROM utiliser ?](#2-quelle-rom-utiliser-)
+3. [Les nouveautés de la v1.0](#3-les-nouveautés-de-la-v10)
+4. [Jouer sur console ou émulateur](#4-jouer-sur-console-ou-émulateur)
+5. [Garder ta sauvegarde](#5-garder-ta-sauvegarde)
+6. [Configurations testées](#6-configurations-testées)
+7. [Problèmes connus](#7-problèmes-connus)
+8. [Questions fréquentes](#8-questions-fréquentes)
+9. [Signaler un problème ou une erreur de traduction](#9-signaler-un-problème-ou-une-erreur-de-traduction)
+10. [Changelog, crédits et contact](#10-changelog-crédits-et-contact)
+11. [Spoilers : l'aventure secrète](#11-spoilers--laventure-secrète)
 
-Avec xdelta3 :
+## 1. Télécharger et installer
+
+Trois méthodes, au choix. Les trois donnent exactement la même ROM.
+
+| Méthode | Pour qui ? | Lien |
+|---|---|---|
+| **1. Installateur Windows** | Le plus simple sur PC | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
+| **2. Installateur en ligne** | Sur ordinateur, sans rien installer | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
+| **3. Patchs xdelta** | Joueurs expérimentés | [USA](PATCHS/DQ9_Extended_v1.0_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_JAP.xdelta) |
+
+Tous les fichiers sont aussi sur la page [Releases](https://github.com/damien080505/DQ9-Extended/releases).
+
+### Méthode 1 : installateur Windows
+
+1. Télécharge `DQ9 Extended Patcher.exe` (aucune installation : il se lance directement).
+2. Clique sur **Parcourir** et choisis ta ROM originale. La région est reconnue toute seule.
+3. *(Facultatif)* Écris le nom de ta sauvegarde. Exemple : ta sauvegarde s'appelle `DQ9.sav` ? Écris `DQ9`.
+   La ROM s'appellera `DQ9.nds`, et ton émulateur retrouvera ta partie.
+4. Choisis le dossier où créer la ROM, puis clique sur **Convertir**.
+
+L'installateur vérifie la ROM avant et après. Il ne modifie jamais ta ROM originale ni tes sauvegardes, et il ne
+remplace jamais un fichier existant. Rien n'est envoyé sur Internet. Langues : français, anglais, japonais.
+
+Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur
+**Exécuter quand même**. Ce message apparaît pour tous les petits programmes non signés.
+
+### Méthode 2 : installateur en ligne
+
+1. Ouvre [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/).
+2. Choisis ta ROM originale, écris le nom de ta sauvegarde si tu veux, puis clique sur **Convertir**.
+3. La ROM se télécharge toute seule. Un bouton permet de la télécharger à nouveau.
+
+Tout se passe dans ton navigateur : ta ROM n'est jamais envoyée sur Internet. Il faut un navigateur récent et environ
+1 Go de mémoire libre. Sur un vieux téléphone, la conversion peut échouer : utilise alors un ordinateur.
+
+### Méthode 3 : patchs xdelta
+
+Applique le patch de ta région sur ta ROM originale avec l'outil de ton choix : xdelta3, Delta Patcher,
+[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)…
 
 ```
-xdelta3 -d -s "<ROM US d'origine>.nds" patches/02_dq9_extended/dq9_extended_v8.xdelta dq9_extended.nds
+xdelta3 -d -s "ROM originale.nds" DQ9_Extended_v1.0_USA.xdelta DQ9_Extended_v1.0_USA.nds
 ```
 
-Ou avec un outil graphique (Delta Patcher, xdelta UI) : ROM source = ROM US d'origine, patch = le fichier `.xdelta`.
-Vérifier ensuite le SHA-1 du résultat avec le tableau ci-dessus. Langue de la console ou de l'émulateur : français.
+Vérifie ensuite l'empreinte du résultat avec [CHECKSUMS.txt](CHECKSUMS.txt).
 
-## Ce que fait chaque patch
+### Vidéos d'installation
 
-**`dq9_dlc_unlock_v1.xdelta`** : rend accessibles les quêtes distribuées à l'origine en téléchargement, sans connexion.
+Des vidéos d'installation en français, en anglais et en japonais arrivent bientôt ou déja présente sur cette chaine : https://www.youtube.com/channel/UCmW1wX-Nsm4aC3WoZWcxyDw. Elles seront ajoutées ici dès leur
+publication.
 
-**`dq9_extended_v8.xdelta`** : le mod complet, notamment :
-- nouveaux objets et équipements (armes, boucliers, armures), avec modèles 3D et icônes recolorés, recettes d'alchimie, raretés « 5 étoiles rouges » ;
-- extension de capacité de certaines listes du sac et de la sauvegarde (code ARM9/ITCM) ;
-- boss « legacy » supplémentaires (Corvus, Corvus final, Roi Govin, Govin final), avec stats par niveau, actions et verrous de niveau ;
-- vocation Sommité remplacée par Héros (stats, sorts, arbre de compétences, équipement) ;
-- corrections du compteur de recettes de l'Alchimanach.
+## 2. Quelle ROM utiliser ?
 
-Limite : le projet de base n'est pas dans ce dépôt. Il contient le code du jeu extrait de la ROM, qui ne peut pas être partagé. De même, enemy_recomp.gp2 (archive des modèles de monstres recompressée) est dérivée de la ROM.
-## Chaîne de production
+Il faut une ROM **originale et non modifiée** de Dragon Quest IX. Les installateurs la vérifient pour toi.
 
-`configs/production/*.json` → `scripts/` → données binaires du jeu → patch xdelta.
+| Région | ROM originale | Langues du jeu | Patch |
+|---|---|---|---|
+| USA | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | anglais, français, espagnol | `DQ9_Extended_v1.0_USA.xdelta` |
+| Europe | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | anglais, français, allemand, espagnol, italien | `DQ9_Extended_v1.0_EUR.xdelta` |
+| Japon | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | japonais | `DQ9_Extended_v1.0_JAP.xdelta` |
 
-1. **Configuration (JSON)** : chaque objet, recette, boss et vocation est décrit dans un fichier de `configs/production/` (statistiques, noms, descriptions, recettes, couleurs, actions, niveaux).
-2. **Scripts d'injection** :
-   - `objets_build.py` lit les lots d'objets (`lot1.json` à `lot8.json`) et écrit les tables d'objets, de recettes, de combat, de tri et de boutiques, ainsi que les modèles et icônes recolorés ;
-   - `boss_legacy_build.py` lit `boss_legacy.json` et écrit les fiches des monstres, leurs actions, leurs verrous de niveau et les tables des antres ;
-   - `vocations_build.py` lit `vocations.json` et écrit les tables de niveau, de sorts, d'équipement et les noms des vocations.
-3. **Données binaires** : les scripts réécrivent les archives et fichiers de données de la ROM (format `.gp2`, `.nat`, `.bin`) puis la ROM elle-même.
-4. **Patch xdelta** : la ROM obtenue est comparée à la ROM US d'origine pour produire le fichier `.xdelta` de `patches/`.
+Les empreintes des ROM originales et finales sont dans [CHECKSUMS.txt](CHECKSUMS.txt).
 
-Les trois scripts s'appuient sur des modules utilitaires (lecture des archives `.gp2`, couleurs, en-tête de ROM, tables à étiquettes, modèles 3D, textures et formats compressés) qui sont tous inclus dans `scripts/`.
+**Changer la langue :** le jeu prend la langue de la console. Sur émulateur, change la langue de la console virtuelle
+(DeSmuME : menu **Config > Firmware Settings > Language**), puis relance le jeu.
 
-## Lancer les scripts
+## 3. Les nouveautés de la v1.0
 
-1. Extraire la ROM US vanilla avec `dsd` dans `work/rom_usa/files/`.
-2. Régénérer `enemy_recomp.gp2` avec `recomp_enemy.py`.
-3. Lancer les scripts avec les JSON de `configs/production/` :
-   - `python -I scripts/objets_build.py <base.nds> configs/production/lot8.json <out.nds>`
-   - `python -I scripts/boss_legacy_build.py <in.nds> <enemy_recomp.gp2> configs/production/boss_legacy.json <out.nds>`
-   - `python -I scripts/vocations_build.py <in.nds> configs/production/vocations.json <out.nds>`
+Tous les textes ajoutés par Extended sont traduits dans les six langues du jeu.
 
-Limite : la ROM de base (`dq9_v7_5a_base.nds`, issue du projet v6.3c) contient du code extrait du jeu et n'est pas partagée. On peut donc lancer la chaîne sur ses propres fichiers, mais on ne retombe pas sur le SHA-1 exact du patch. Le patch xdelta reste la référence pour le résultat final.
+### Nouvelle vocation : le Héros
+
+![Vocation Héros](IMAGES/vocation_heros_fr.png)
+
+- Le **Héros** remplace la Sommité. Il manie l'épée, l'éventail, l'arc et le bouclier.
+- Arbre d'aptitudes propre : **Héroïsme**.
+- Sorts de soin, de feu et d'explosion, et des aptitudes de foudre : **Éclair crépitant**, **Coup de foudre**,
+  **Terrible éclair** et **Désastre**.
+- Son coup de grâce, **Appel de l'héroïsme**, augmente l'attaque et la défense de toute l'équipe.
+- Il se débloque avec la quête 118, **Une lumière est née**, après la fin de l'histoire.
+- Les quêtes 118 à 120 deviennent les quêtes du Héros. Elles sont données par **Aphrodia**, à Ouadi.
+
+### Vocations revues
+
+- **Troubadour** : il reçoit le charme de l'ancienne Sommité, apprend Gigatornade au niveau 58 et a un nouvel arbre
+  d'aptitudes (Relooking, One-man-show, Charme + 100…).
+- **Livre du Héros** : porté dans l'inventaire, il donne **Chance de grâce** à toutes les vocations. Pour 56 PM, une
+  chance sur deux de rendre le coup de grâce disponible.
+- **Traité du Troubadour** : il donne **Ruée vers l'or** au lieu de Chant du combattant.
+
+### Nouveaux équipements
+
+![Équipements](IMAGES/equipement_jp_1.png) ![Équipements](IMAGES/equipement_jp_2.png)
+
+- **12 armes 5 étoiles rouges**, une par type d'arme : dague extraordinaire, épée astrale, gringhamiste, bâton de
+  sagesse, fantastuisane, matraclysme, nébulirang, griffes drago-impériales, éventail divin, hachéclipse,
+  pilon galactique, arc du firmament.
+- **2 boucliers** : enfer et paradis.
+- **8 pièces d'armure** : coiffe saisonnière, démheaumniaque, manteau omniscient, armystique, gants magistraux,
+  pantalon exponentiel, spartiates éthérées, bottes de légende.
+- Chaque pièce a son nom, sa description, ses stats et ses propres couleurs.
+
+### Nouveaux objets et alchimie
+
+- **Orbe noir**, **orbe blanc** et **agate d'évolution pure** : ingrédients rares d'alchimie.
+- **De nouvelles recettes d'alchimie**, toutes dans l'Alchimanach.
+
+### Six boss Legacy
+
+![Boss Legacy](IMAGES/boss_legacy.png)
+
+- **Corvus**, **Corvus final**, **Roi Govin de Klenfer**, **Roi Govin de Klenfer final**, **Dhoulmagus original** et
+  **Léopold**.
+- Chacun a sa carte au trésor Legacy, du niveau 1 au niveau 99, et ses répliques avant le combat.
+- Plus le niveau monte, plus le boss agit souvent et plus ses attaques changent.
+
+![Cartes Legacy](IMAGES/cartes_legacy_fr.png) ![Dialogue de boss](IMAGES/boss_dialogue_fr.png)
+
+### Nouvelles quêtes
+
+- **185 Un créateur bien curieux**, **186 Le collectionneur d'Ouadi** et **187 Une batterie pour Coco**.
+- La première apparaît à Chérubelle après la quête 39.
+- **Les 64 quêtes téléchargeables du jeu d'origine sont accessibles**, sans connexion ni téléchargement : chacune
+  apparaît d'elle-même quand ses conditions habituelles sont remplies, dans la catégorie « Quêtes bonus », comme si
+  elle avait été téléchargée.
+
+### Confort et corrections
+
+- **Sac agrandi** : objets 200 places (152 à l'origine), objets importants 110 (94), armes 304 (272),
+  boucliers 64 (48), bras 96 (80). Les places en plus sont gardées dans la sauvegarde.
+- **Alchimanach** : correction d'un plantage du jeu d'origine quand on connaît beaucoup de recettes.
+- **Arbres d'aptitudes** : le jeu lit maintenant le vrai bonus de chaque panneau.
+- **Coiffes** : les cheveux s'affichent correctement sous la coiffe saisonnière et le démheaumniaque.
+- **Écran de présentation** au démarrage, avec un QR code.
+
+### Et une aventure secrète…
+
+Après certaines quêtes, deux personnages proposent une aventure inédite, avec un nouveau boss. Les détails sont dans
+la [section spoilers](#11-spoilers--laventure-secrète).
+
+## 4. Jouer sur console ou émulateur
+
+La ROM créée s'utilise comme n'importe quelle ROM de Nintendo DS. Pas à pas pour chaque support :
+[guide d'installation](DOCUMENTATION/FR/GUIDE_INSTALLATION.md).
+
+- **PC** : DeSmuME ou melonDS. Ouvre la ROM créée.
+- **Android** : DraStic ou melonDS. Copie la ROM sur le téléphone, puis ouvre-la.
+- **iPhone, iPad** : Delta. Copie la ROM sur l'iPhone, puis ajoute-la dans Delta avec le bouton **+**.
+- **DSi ou 3DS** : TWiLight Menu++, réglé en **mode DSi forcé** (obligatoire, voir ci-dessous).
+- **DS et DS Lite** : pas encore compatibles (voir ci-dessous).
+
+### Régler TWiLight Menu++ (DSi, 3DS)
+
+Extended a besoin de plus de mémoire que le jeu d'origine. Sans le mode DSi forcé, le menu (bouton X) peut se
+bloquer, ou un écran « Heap Allocation Error » peut apparaître. Le mode DSi forcé donne au jeu 4 Mo de mémoire en plus.
+
+1. Copie la ROM dans ton dossier de jeux (par exemple `roms/nds`), et ta sauvegarde dans le dossier `saves` à côté,
+   avec le même nom.
+2. Dans TWiLight Menu++, sélectionne le jeu **sans le lancer**, puis appuie sur **Y** : les réglages du jeu s'ouvrent.
+3. Choisis le réglage **Run in** (« Lancer en » selon la langue du menu) et mets-le sur **DSi mode (Forced)**
+   (« Mode DSi (forcé) »).
+4. Quitte les réglages, puis lance le jeu. Le réglage est gardé pour ce jeu.
+
+### DS et DS Lite
+
+Pas encore compatibles : ces consoles n'ont pas de mode DSi, et Extended n'a pas assez de mémoire avec leur lanceur.
+Le menu peut se bloquer. Une solution est à l'étude pour une prochaine version.
+
+## 5. Garder ta sauvegarde
+
+Tu peux continuer ta partie de Dragon Quest IX dans Extended :
+
+1. **Fais une copie de ta sauvegarde** et range-la à part.
+2. Crée la ROM avec **le même nom** que ta sauvegarde. Exemple : `DQ9.sav` → écris `DQ9` dans l'installateur →
+   `DQ9.nds`.
+3. Place la ROM là où ton émulateur ou TWiLight Menu++ attend tes jeux, puis lance-la : ta partie est là.
+
+Tes personnages Sommité deviennent des Héros. Tes objets, cartes, quêtes et niveaux sont gardés.
+Une sauvegarde jouée dans Extended n'est pas prévue pour revenir dans le jeu d'origine : garde ta copie.
+Détails pour chaque émulateur : [guide d'installation](DOCUMENTATION/FR/GUIDE_INSTALLATION.md#garder-ta-sauvegarde).
+Sur Delta (iPhone, iPad), la méthode est différente : elle est expliquée dans le même guide.
+
+## 6. Configurations testées
+
+| Quoi | Configuration | Résultat |
+|---|---|---|
+| Jeu complet, ROM USA, EUR et JAP | DeSmuME sur Windows | testé par l'auteur |
+| Installateur Windows, 3 régions | Windows 11 | ROM identiques aux versions finales (SHA-256) |
+| Installateur en ligne, 3 régions | Microsoft Edge sur Windows 11 | ROM identiques aux versions finales (SHA-256) |
+| Patchs xdelta, 3 régions | Rom Patcher JS | ROM identiques aux versions finales (SHA-256) |
+| Console : ROM EUR | DSi XL, TWiLight Menu++ v27.23.0 (nds-bootstrap v2.15.0), **mode DSi forcé** | environ 1 h de jeu (quêtes, boss, menus) sans problème, testé par l'auteur |
+| Jeu sur iPhone : ROM EUR | Delta | fonctionne sans problème, testé par l'auteur |
+
+**À confirmer :** 3DS avec TWiLight Menu++ en mode DSi forcé, ROM USA et JAP sur console, melonDS, DraStic,
+téléphones Android, iPad, Firefox et Safari.
+
+**Pas compatible pour l'instant :** DS et DS Lite, et TWiLight Menu++ en mode DS ou en mode DSi normal.
+Tes retours sont les bienvenus.
+
+## 7. Problèmes connus
+
+- Certaines animations des nouvelles aptitudes du Héros seront améliorées dans une future version.
+- Les monstres du palais réapparaissent après avoir quitté la zone et y être revenu, après le départ de Damso et Coco.
+- Des erreurs de traduction peuvent encore subsister malgré les vérifications.
+
+Liste à jour : [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
+
+## 8. Questions fréquentes
+
+**C'est gratuit ?** Oui, entièrement. Extended est un projet de fan, gratuit et non officiel.
+
+**Où trouver la ROM ?** Aucun fichier du jeu n'est fourni ici. Utilise ta propre copie de Dragon Quest IX.
+
+**L'installateur dit que ma ROM ne correspond pas.** Ta ROM est modifiée, déjà patchée, ou c'est une copie
+différente. Il faut la ROM originale non modifiée de la liste plus haut.
+
+**Je ne retrouve pas ma partie.** La ROM et la sauvegarde doivent avoir le même nom, au même endroit. Voir
+[Garder ta sauvegarde](#5-garder-ta-sauvegarde).
+
+**Comment jouer en allemand, en espagnol ou en italien ?** Prends la ROM européenne et change la langue de la console.
+
+**Le patch xdelta ne s'applique pas avec mon outil.** Vérifie que tu utilises le patch de ta région et la ROM
+originale. Sinon, utilise l'installateur Windows ou en ligne.
+
+**Mon antivirus bloque l'installateur.** C'est un petit programme non signé. Ses sources sont dans
+[INSTALLATEUR/sources](INSTALLATEUR/sources). Tu peux aussi utiliser l'installateur en ligne.
+
+## 9. Signaler un problème ou une erreur de traduction
+
+Pour un bug : ouvre un ticket sur la page [Issues](https://github.com/damien080505/DQ9-Extended/issues/new/choose).
+Un formulaire te guide (version, région, langue, console ou émulateur, étapes, capture d'écran).
+
+Tu as vu une erreur de traduction, une faute, une phrase bizarre ou un texte qui dépasse ? Écris-moi dans ta langue :
+
+- 🇫🇷 **Français** : Tu as trouvé une erreur de traduction, une faute ou un problème d'affichage ? Écris-moi en français, je corrigerai.
+- 🇬🇧 **English**: Found a translation error, a typo or a display problem? Write to me in English and I'll fix it.
+- 🇯🇵 **日本語**：翻訳の間違い、誤字、表示の不具合を見つけたら、日本語で気軽にご連絡ください。修正します。
+- 🇩🇪 **Deutsch**: Du hast einen Übersetzungsfehler, einen Tippfehler oder ein Anzeigeproblem gefunden? Schreib mir auf Deutsch, ich korrigiere es.
+- 🇪🇸 **Español**: ¿Has encontrado un error de traducción, una errata o un problema de visualización? Escríbeme en español y lo corregiré.
+- 🇮🇹 **Italiano**: Hai trovato un errore di traduzione, un refuso o un problema di visualizzazione? Scrivimi in italiano e lo correggerò.
+
+Contact : [Issues GitHub](https://github.com/damien080505/DQ9-Extended/issues) · Discord **NowL_Damso** ·
+TikTok [@dragonquestextended](https://www.tiktok.com/@dragonquestextended)
+
+## 10. Changelog, crédits et contact
+
+- [CHANGELOG.md](CHANGELOG.md) : historique des versions.
+- [KNOWN_ISSUES.md](KNOWN_ISSUES.md) : problèmes connus.
+- [CREDITS.md](CREDITS.md) : crédits et licences.
+- [CHECKSUMS.txt](CHECKSUMS.txt) : empreintes des fichiers.
+
+**Créateur : NowL Damso (Damsss)**
+
+| Réseau | Lien |
+|---|---|
+| TikTok | [@dragonquestextended](https://www.tiktok.com/@dragonquestextended) |
+| TikTok (secondaire) | [@damsss089](https://www.tiktok.com/@damsss089) |
+| YouTube | [@dragonquestprojet](https://www.youtube.com/@dragonquestprojet) |
+| Discord | NowL_Damso |
+| GitHub | [damien080505/DQ9-Extended](https://github.com/damien080505/DQ9-Extended) |
+
+*Dragon Quest* est une marque de Square Enix. Extended est un projet communautaire gratuit et non officiel,
+indépendant des ayants droit de Dragon Quest IX. Il ne contient aucune ROM.
+
+## 11. Spoilers : l'aventure secrète
+
+<details>
+<summary><b>Afficher les spoilers</b> (l'aventure de Damso et Coco, Nokturnus l'Absolu, la Fygg rose)</summary>
+
+### L'aventure de Damso et Coco
+
+- **Damso** et **Coco** sont deux nouveaux personnages, liés aux quêtes 185 à 187.
+- Une fois les quêtes **183** et **187** terminées, va voir Damso à **Dracocardis**. La quête 183 est une des
+  quêtes téléchargeables du jeu d'origine, accessible directement dans Extended.
+- Reviens le voir **seul ou à deux** : Damso et Coco rejoignent ton équipe. Damso est un Sage 99 +10, Coco un
+  Gladiateur 99 +5.
+- Ils t'emmènent vers le **grand tombeau au nord du palais de Lanfair**.
+- Si l'équipe perd, ils retournent à Dracocardis : il suffit d'aller leur reparler.
+
+### Nokturnus l'Absolu
+
+- Un nouveau boss t'attend devant le grand tombeau : **Nokturnus l'Absolu**, avec ses propres répliques, ses trois
+  formes et une scène de victoire.
+
+### La Fygg rose
+
+- Après la victoire, une **Fygg rose** apparaît devant le tombeau.
+- Damso et Coco te disent au revoir et quittent l'équipe. On peut ensuite les retrouver au **Kilimagmaro**.
+
+</details>

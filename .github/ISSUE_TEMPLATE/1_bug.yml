@@ -1,0 +1,61 @@
+name: "Bug / Bug / 不具合"
+description: "Signaler un problème dans le jeu ou les installateurs / Report a problem in the game or the installers / ゲームやインストーラーの不具合を報告"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Tu peux écrire en français, en anglais, en japonais, en allemand, en espagnol ou en italien.
+        Thanks! You can write in French, English, Japanese, German, Spanish or Italian.
+        ありがとうございます！フランス語・英語・日本語・ドイツ語・スペイン語・イタリア語のどれでも書けます。
+  - type: dropdown
+    id: version
+    attributes:
+      label: "Version d'Extended / Extended version / バージョン"
+      options: ["v1.0", "Autre / Other / その他"]
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: "Région de la ROM / ROM region / ROMの地域"
+      options: ["USA", "Europe / EUR / 欧州版", "Japon / Japan / 日本版"]
+    validations:
+      required: true
+  - type: dropdown
+    id: langue
+    attributes:
+      label: "Langue du jeu / Game language / ゲームの言語"
+      options: ["Français", "English", "日本語", "Deutsch", "Español", "Italiano"]
+    validations:
+      required: true
+  - type: input
+    id: support
+    attributes:
+      label: "Console ou émulateur / Console or emulator / 本体・エミュレーター"
+      placeholder: "DeSmuME 0.9.13, melonDS 1.0, DraStic, R4, 3DS + TWiLight Menu++…"
+    validations:
+      required: true
+  - type: dropdown
+    id: installateur
+    attributes:
+      label: "Méthode d'installation / Installation method / インストール方法"
+      options: ["Installateur Windows / Windows installer / Windows版", "Installateur en ligne / Online installer / オンライン版", "Patch xdelta / xdeltaパッチ"]
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description du problème / What happened? / 不具合の内容"
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: "Étapes pour reproduire / Steps to reproduce / 再現手順"
+      placeholder: "1. …\n2. …\n3. …"
+    validations:
+      required: true
+  - type: textarea
+    id: captures
+    attributes:
+      label: "Capture d'écran (facultatif) / Screenshot (optional) / スクリーンショット（任意）"
+      description: "Glisse une image ici / Drag an image here / 画像をここにドラッグ"

@@ -1,0 +1,41 @@
+name: "Traduction / Translation / 翻訳"
+description: "Erreur de traduction, faute, phrase bizarre ou texte qui dépasse / Translation error, typo, odd sentence or overflowing text / 翻訳ミス・誤字・表示の不具合"
+labels: ["traduction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🇫🇷 Tu as trouvé une erreur de traduction, une faute ou un problème d'affichage ? Écris-moi en français, je corrigerai.
+        🇬🇧 Found a translation error, a typo or a display problem? Write to me in English and I'll fix it.
+        🇯🇵 翻訳の間違い、誤字、表示の不具合を見つけたら、日本語で気軽にご連絡ください。修正します。
+        🇩🇪 Du hast einen Übersetzungsfehler, einen Tippfehler oder ein Anzeigeproblem gefunden? Schreib mir auf Deutsch, ich korrigiere es.
+        🇪🇸 ¿Has encontrado un error de traducción, una errata o un problema de visualización? Escríbeme en español y lo corregiré.
+        🇮🇹 Hai trovato un errore di traduzione, un refuso o un problema di visualizzazione? Scrivimi in italiano e lo correggerò.
+  - type: dropdown
+    id: langue
+    attributes:
+      label: "Langue / Language / 言語 / Sprache / Idioma / Lingua"
+      options: ["Français", "English", "日本語", "Deutsch", "Español", "Italiano"]
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: "Région de la ROM / ROM region / ROMの地域"
+      options: ["USA", "Europe / EUR / 欧州版", "Japon / Japan / 日本版"]
+    validations:
+      required: true
+  - type: textarea
+    id: texte
+    attributes:
+      label: "Texte actuel et correction proposée / Current text and suggested fix / 現在の文と修正案"
+    validations:
+      required: true
+  - type: input
+    id: lieu
+    attributes:
+      label: "Où ? (lieu, menu, personnage) / Where? (place, menu, character) / 場所（町・メニュー・人物）"
+  - type: textarea
+    id: capture
+    attributes:
+      label: "Capture d'écran (facultatif) / Screenshot (optional) / スクリーンショット（任意）"
