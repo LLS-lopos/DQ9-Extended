@@ -33,5 +33,5 @@ ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0_JAP.nds  (268435456
   SHA-1   3e1eced54cfbafad37ea5426a7c3b32314381942
 
 [Installateur Windows / Windows installer / Windows版インストーラー]
-INSTALLATEUR/DQ9 Extended Patcher.exe  (53351936 octets / bytes)
-  SHA-256 38717cc6ed995b4af6458daee8c00b226d8af9e90fc6576a2f6e2cf3785ae57d
+INSTALLATEUR/DQ9 Extended Patcher.exe  (53169664 octets / bytes)
+  SHA-256 146306aa6f0e9424e66de4a21a37202ea52a121be4c164cb437ae8886c9f6f7d
