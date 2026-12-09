@@ -2,6 +2,8 @@
 
 # Dragon Quest IX Extended — v1.0
 
+[![Discord officiel de Dragon Quest IX Extended](https://img.shields.io/badge/Discord-Rejoindre%20le%20serveur%20officiel-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
+
 ![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
 
 **Dragon Quest IX Extended** est un mod gratuit de *Dragon Quest IX : Les Sentinelles du Firmament* (Nintendo DS).

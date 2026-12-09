@@ -2,6 +2,8 @@
 
 # Dragon Quest IX Extended — v1.0
 
+[![Dragon Quest IX Extended 公式Discord](https://img.shields.io/badge/Discord-%E5%85%AC%E5%BC%8F%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
+
 ![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
 
 **Dragon Quest IX Extended** は、ニンテンドーDS『ドラゴンクエストIX 星空の守り人』の無料改造（MOD）です。

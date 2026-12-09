@@ -2,6 +2,8 @@
 
 # Dragon Quest IX Extended — v1.0
 
+[![Official Dragon Quest IX Extended Discord](https://img.shields.io/badge/Discord-Join%20the%20official%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
+
 ![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
 
 **Dragon Quest IX Extended** is a free mod of *Dragon Quest IX: Sentinels of the Starry Skies* (Nintendo DS).
